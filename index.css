@@ -1,0 +1,93 @@
+* {
+    font-family: "Amarante", serif;
+    font-style: italic;
+}
+
+h1 {
+    font-size: 48px;
+    text-align: center;
+    text-decoration: underline;
+    background: rgb(255, 240, 240);
+}
+
+body {
+    color: black;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+h2 {
+    font-size: 36px;
+    text-decoration: underline;
+}
+
+div {
+    border: 2px solid rgb(255, 253, 253);
+    margin: 10px;
+    padding: 10px;
+    background-color: rgba(255, 59, 59, 0.071);
+    border-radius: 25px;
+    box-shadow: 7px 7px 5px;
+}
+
+div>p {
+    font-size: 27px;
+    ;
+}
+
+div>img {
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    width: 80%;
+}
+
+ol {
+    display: flex;
+    justify-content: space-between;
+    list-style-type: none;
+}
+
+ol>li {
+    padding: 10px;
+    margin: 5px;
+    font-size: 27px;
+    ;
+    border: 2px solid rgb(248, 122, 122);
+    background-color: rgba(255, 0, 0, 0.337);
+    border-radius: 12px;
+    text-decoration: none;
+}
+
+#air {
+    background-image: url("air.jpg");
+    color: white;
+
+}
+
+#pani {
+    background-image: url("pani.webp");
+    background-size: cover;
+    color: white;
+}
+
+#land {
+    background-image: url("land2.jpg");
+    background-size: cover;
+    color: white;
+
+}
+
+#kalu {
+
+    background-image: url("nancy\ didi.jpg");
+    background-size: cover;
+    background-repeat: no-repeat;
+    color: white;
+}
+
+div>h3 {
+    font-size: 27px;
+    ;
+    text-align: center;
+}
